@@ -1,2 +1,2 @@
 # task-Lab
-Feel free to look around task Lab, most of it is self explanatory. When an experiment in task Lab works out it usually moves to its own side project. Nothing fancy in task Lab, just work I wanted to keep around.
+Local task CLI (Python 3, stdlib only): `python app.py add "Write tests"`, `python app.py list`, `python app.py done 1`. Data: `tasks.json` (override with `--file PATH` before the command). Tests: `python -m unittest -v`.
